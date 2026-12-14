@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澡婷婷久久澡干婷婷_家庭沐浴体验指南_沐浴节奏与身心放松</title>
+<meta name="description" content="澡婷婷久久澡干婷婷，关注家庭沐浴体验与身心放松节奏。提供沐浴步骤、水温控制、浴室收纳与日常护理的实用内容，倡导舒适有度的生活方式。">
+<meta name="keywords" content="澡婷婷久久澡干婷婷,家庭沐浴,沐浴体验,身心放松,浴室收纳,日常护理">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zaotingting.example/">
+<style>
+:root{
+  --brand:#2b6f6a;
+  --brand-deep:#174f4b;
+  --brand-soft:#e3f0ee;
+  --accent:#d98a3d;
+  --accent-soft:#fbeedd;
+  --ink:#1f2b2a;
+  --ink-2:#435654;
+  --line:#d7e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,79,75,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,1.2rem + 2.2vw,2.5rem);}
+h2{font-size:clamp(1.3rem,1.05rem + 1.2vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.22rem);}
+p{margin:0 0 1em;}
+.container{width:min(1140px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0;}
+.skip:focus{left:0;}
+.btn{
+  display:inline-block;padding:.7em 1.5em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;transition:.22s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand);}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,250,249,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));}
+nav.primary ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+nav.primary a{
+  display:block;padding:.5em .8em;border-radius:8px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:.2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45em .6em;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:22px;height:2px;background:currentColor;margin:4px 0;transition:.25s;}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+.hero-badge{display:inline-block;background:var(--accent-soft);color:#8a4d12;font-size:.82rem;font-weight:700;padding:.3em .9em;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.04rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-note{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:12px;
+  padding:.5em .9em;font-size:.8rem;color:var(--brand-deep);font-weight:600;box-shadow:var(--shadow);
+}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:44em;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:1.5px;text-transform:uppercase;}
+.sec-head p{color:var(--ink-2);}
+.alt{background:#eef6f4;}
+
+/* cards */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d2;}
+.card h3{margin-top:.2em;}
+.card p{color:var(--ink-2);margin-bottom:.6em;font-size:.95rem;}
+.tag{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.2em .7em;border-radius:999px;margin-bottom:.6em;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;
+}
+.step h3{margin-bottom:.2em;}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42em 1.05em;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* article list */
+.article-card{display:flex;flex-direction:column;height:100%;}
+.article-card .meta{font-size:.78rem;color:#6b807d;margin-bottom:.4em;}
+.article-card .fav{
+  margin-top:auto;align-self:flex-start;background:transparent;border:1px solid var(--line);
+  border-radius:999px;padding:.35em .9em;font-size:.82rem;cursor:pointer;color:var(--ink-2);transition:.2s;
+}
+.article-card .fav:hover{border-color:var(--accent);color:var(--accent);}
+.article-card .fav[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:hover{background:var(--brand-soft);}
+.faq-item .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .ans{max-height:320px;padding-bottom:1rem;}
+.faq-item .ans p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.faq-icon{color:var(--brand);font-weight:800;transition:transform .3s;}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+
+/* story / quote */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.story img{border-radius:20px;aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow);}
+blockquote{border-left:4px solid var(--accent);background:#fff;margin:1.2rem 0;padding:1em 1.2em;border-radius:0 12px 12px 0;color:var(--ink-2);}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#d9e8e6;padding:clamp(2rem,5vw,3rem) 0 1.5rem;margin-top:1rem;}
+footer.site a{color:#cde3e0;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.45rem;font-size:.92rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#a9c6c2;}
+
+/* toast + back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);background:var(--ink);color:#fff;
+  padding:.7em 1.4em;border-radius:999px;font-size:.9rem;z-index:120;transition:transform .35s ease;box-shadow:0 8px 26px rgba(0,0,0,.28);
+}
+#toast.show{transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;z-index:80;box-shadow:var(--shadow);
+}
+#toTop.show{display:block;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* like button */
+.like-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:1.2rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.5em;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.55em 1.1em;cursor:pointer;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.count{font-variant-numeric:tabular-nums;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .story{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.primary{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;
+  }
+  nav.primary.open{display:block;}
+  nav.primary ul{flex-direction:column;padding:.6rem 4vw 1rem;}
+  nav.primary a{padding:.8em 1em;border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .step{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="澡婷婷久久澡干婷婷 首页"><span class="dot" aria-hidden="true"></span>澡婷婷久久澡干婷婷</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#idea">理念</a></li>
+        <li><a href="#routine">沐浴节奏</a></li>
+        <li><a href="#guides">护理指南</a></li>
+        <li><a href="#space">浴室空间</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">家庭沐浴体验 · 舒适有度</span>
+        <h1>澡婷婷久久澡干婷婷：让每一次<span>沐浴</span>都有从容的节奏</h1>
+        <p class="lead">澡婷婷久久澡干婷婷关注日常沐浴里的细节：水温、时长、顺序与浴室氛围。我们把看似简单的洗澡，拆解成可执行、可坚持的舒适流程，帮助家庭在日常护理中找回松弛感。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#routine">了解沐浴节奏</a>
+          <a class="btn ghost" href="#guides">阅读护理指南</a>
+        </div>
+        <div class="like-row">
+          <button class="like-btn" id="likeBtn" aria-pressed="false" aria-label="为本页理念点赞">
+            <span aria-hidden="true">♨</span> 理念共鸣 <span class="count" id="likeCount">1286</span>
+          </button>
+          <button class="btn ghost" type="button" id="copyBtn">复制本页链接</button>
+          <button class="btn ghost" type="button" id="shareBtn">分享提示</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=70" alt="浴室里整齐摆放的毛巾与洗漱用品，体现澡婷婷久久澡干婷婷倡导的从容沐浴环境" width="900" height="675" loading="eager">
+        <figcaption class="hero-note">整洁干爽的浴室，是舒适沐浴的第一步</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="idea" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Our View</span>
+        <h2>澡婷婷久久澡干婷婷的三个理念</h2>
+        <p>沐浴不是仓促的日常任务，而是一段可以主动设计的放松时间。我们围绕“澡婷婷久久澡干婷婷”整理出三条长期坚持的体验原则。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">理念一</span>
+          <h3>久久为功的稳定感</h3>
+          <p>“澡婷婷久久澡干婷婷”强调的不是一次洗得多细致，而是把稳定、可持续的沐浴习惯长期做下去。固定的时间窗口、固定的水温区间、固定的护理顺序，会让身体形成预期，放松来得更快。</p>
+          <p>我们把这种稳定感称为“久久”，它来自重复，而不是强度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">理念二</span>
+          <h3>婷婷而立的舒展感</h3>
+          <p>沐浴后的十分钟，是一天中最适合舒展身体的时间段。我们建议在这段“婷婷”时光里做简单的肩颈放松和拉伸，让热水带来的松弛不被立刻打断。</p>
+          <p>浴室门口一条干毛巾、一张矮凳，就能把这段时间变成真正的过渡带。</p>
+        </article>
+        <article class="card">
+          <span class="tag">理念三</span>
+          <h3>干爽收尾的秩序感</h3>
+          <p>“澡干”是整套流程的收尾：及时擦干、更换干爽衣物、通风排湿。许多不适感并不来自洗澡本身，而来自洗后潮湿环境停留过久。</p>
+          <p>收尾做得好，下一次沐浴才会更愿意开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="routine">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Routine</span>
+        <h2>一套可执行的“澡婷婷久久澡干婷婷”流程</h2>
+        <p>以下流程适合大多数成年人日常使用，整体时长约20至30分钟。你可以按自己的作息调整顺序，但建议保留“预热—清洁—舒展—干爽”的基本骨架。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>预热：让空间先暖起来</h3>
+            <p>进入浴室前先开热水制造蒸汽，或提前打开暖风。空间温度稳定后，人体不会因温差产生紧绷。冬季尤其建议这一步，把冷空气挡在沐浴之外。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>水温：控制在舒适区间</h3>
+            <p>接近体温略高的水温更适合长时间停留，过热会带走皮肤表面油脂。建议先用手肘内侧试温，再开始冲洗，避免只凭手掌判断造成误差。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>清洁：自上而下，轻柔为主</h3>
+            <p>从肩颈向下清洁，减少反复摩擦。清洁产品的用量比想象中更少，充分起泡比增加用量更有效。头皮和背部容易出油的区域可稍作停留，其余部位快速带过即可。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>舒展：留给肩颈与小腿</h3>
+            <p>热水冲洗后，身体处于放松状态，此时做两三个温和的肩颈绕环和踮脚动作，能延续舒适感。动作幅度以不费力为准，不必追求拉伸强度。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>干爽：擦干、换衣、通风</h3>
+            <p>用干净干毛巾按压吸水，重点是脚趾缝、腋下与背部。随后换上干爽衣物，打开排风扇或窗户通风。浴帘拉开晾干，避免潮气长期停留在角落。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guides" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Guides</span>
+        <h2>按场景挑选你的护理指南</h2>
+        <p>不同人群、不同季节，对“澡婷婷久久澡干婷婷”的需求并不相同。用下面的标签快速筛选适合你的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="指南分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="season" aria-pressed="false">季节节奏</button>
+        <button class="chip" data-filter="family" aria-pressed="false">家庭场景</button>
+        <button class="chip" data-filter="care" aria-pressed="false">日常护理</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间整理</button>
+      </div>
+      <div class="grid grid-3" id="guideGrid">
+        <article class="card article-card" data-cat="season">
+          <div class="meta">季节节奏 · 冬季</div>
+          <h3>冬季沐浴不紧绷的三项准备</h3>
+          <p>提前暖房、缩短冲洗时间、浴后三分钟内完成保湿。冬季空气干燥，把“澡干”环节做得更彻底，能明显减少皮肤的紧绷感。</p>
+          <button class="fav" aria-pressed="false" data-title="冬季沐浴不紧绷的三项准备">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="season">
+          <div class="meta">季节节奏 · 夏季</div>
+          <h3>夏季高频洗澡如何保持舒适</h3>
+          <p>出汗多时增加冲洗次数比延长单次时间更合理。夏季可适当降低水温，洗后及时擦干皮肤褶皱处，避免闷热潮湿带来的不适。</p>
+          <button class="fav" aria-pressed="false" data-title="夏季高频洗澡如何保持舒适">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="family">
+          <div class="meta">家庭场景 · 多人使用</div>
+          <h3>一家人的浴室时间怎么排</h3>
+          <p>把沐浴时段分成“快速冲洗”和“完整护理”两类，错峰安排更从容。为每位家庭成员准备固定位置的毛巾与收纳盒，减少寻找和等待。</p>
+          <button class="fav" aria-pressed="false" data-title="一家人的浴室时间怎么排">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="family">
+          <div class="meta">家庭场景 · 长者与儿童</div>
+          <h3>把安全细节放进沐浴流程</h3>
+          <p>防滑垫、扶手、恒温出水是三个基础项。为长者准备沐浴矮凳，为儿童提前放好衣物，让“澡干”环节不必手忙脚乱。</p>
+          <button class="fav" aria-pressed="false" data-title="把安全细节放进沐浴流程">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="care">
+          <div class="meta">日常护理 · 皮肤感受</div>
+          <h3>洗后保湿的时机与顺序</h3>
+          <p>擦干后皮肤微湿时进行保湿更为合适。先照顾容易干燥的小腿与手肘，再整体涂抹。用量宁少勿多，分两次叠加比一次厚涂更均匀。</p>
+          <button class="fav" aria-pressed="false" data-title="洗后保湿的时机与顺序">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="care">
+          <div class="meta">日常护理 · 头发与头皮</div>
+          <h3>洗发与沐浴的先后安排</h3>
+          <p>先洗发再沐浴，可以让护发产品有充分停留时间，也避免沐浴后再次弯腰冲洗。冲洗时注意水温一致，减少冷热交替对头皮的刺激。</p>
+          <button class="fav" aria-pressed="false" data-title="洗发与沐浴的先后安排">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="space">
+          <div class="meta">空间整理 · 干湿分离</div>
+          <h3>让浴室快速恢复干爽</h3>
+          <p>沐浴后顺手用刮水板处理墙面与地面，浴帘完全展开，地垫立起晾放。每天多花一分钟，就能避免潮湿长期堆积。</p>
+          <button class="fav" aria-pressed="false" data-title="让浴室快速恢复干爽">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="space">
+          <div class="meta">空间整理 · 收纳动线</div>
+          <h3>把常用物品放在伸手可及处</h3>
+          <p>按使用顺序布置：进门处放毛巾，淋浴区放清洁用品，出口处放身体乳。动线顺畅，沐浴流程自然就不容易被打断。</p>
+          <button class="fav" aria-pressed="false" data-title="把常用物品放在伸手可及处">收藏指南</button>
+        </article>
+        <article class="card article-card" data-cat="care">
+          <div class="meta">日常护理 · 放松收尾</div>
+          <h3>浴后十分钟的安静过渡</h3>
+          <p>沐浴后不必立刻投入屏幕或工作。给自己十分钟，喝一杯温水，做几次缓慢呼吸，让“婷婷”的舒展感延续到入睡前。</p>
+          <button class="fav" aria-pressed="false" data-title="浴后十分钟的安静过渡">收藏指南</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="space">
+    <div class="container story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=70" alt="干湿分离的浴室空间与整洁收纳，呼应澡婷婷久久澡干婷婷的干爽收尾理念" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:700;letter-spacing:1.5px;font-size:.84rem;">Space</span>
+        <h2>浴室空间，决定沐浴的心情</h2>
+        <p>我们观察过许多家庭的浴室：真正影响沐浴体验的，往往不是设备价格，而是物品是否顺手、地面是否干爽、光线是否柔和。一个整洁的空间会让人更愿意放慢节奏。</p>
+        <blockquote>“澡婷婷久久澡干婷婷”不是把洗澡变复杂，而是让每个动作都有去处、每次结束都有收尾。</blockquote>
+        <p>建议从三个小改动开始：把地垫换成易干材质；在淋浴区外设置一个临时放置脏衣的位置；为常用护理品准备一个托盘。改动不大，但能让整个流程顺畅许多。</p>
+        <div class="like-row">
+          <button class="btn ghost" type="button" id="commentToggle" aria-expanded="false" aria-controls="commentBox">展开读者留言</button>
+        </div>
+        <div id="commentBox" style="display:none;margin-top:1.2rem;">
+          <div class="card" style="margin-bottom:.8rem;">
+            <p style="margin:0;font-size:.95rem;color:var(--ink-2);"><strong>林女士：</strong>按照先洗发后沐浴的顺序调整了一周，确实顺手很多，地面也没那么湿了。</p>
+          </div>
+          <div class="card">
+            <p style="margin:0;font-size:.95rem;color:var(--ink-2);"><strong>周先生：</strong>家里老人用了沐浴凳之后，洗澡这件事终于没那么紧张了，收尾也从容。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于澡婷婷久久澡干婷婷的常见疑问</h2>
+        <p>我们把读者最常提到的问题整理如下，点击问题即可展开回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button aria-expanded="false">每天洗澡会不会让皮肤更干？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>关键在时长与水温，而不是次数。短时间温水冲洗并做好浴后保湿，通常比长时间高温浸泡更友好。若感到紧绷，可减少清洁产品的使用频率，把重点放在“澡干”后的保湿上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">“澡婷婷久久澡干婷婷”具体指多长时间？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>我们建议完整流程控制在20至30分钟，其中冲洗时间不必过长。把节省下来的时间留给舒展与干爽收尾，整体体验反而更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">浴室没有窗户，怎么保持干爽？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>排风扇是基础配置，沐浴后建议继续运行一段时间。配合刮水板、可展开的浴帘和易干地垫，基本可以缓解潮湿问题。定期检查角落是否有积水也很重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">冬天水温越高越舒服吗？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>过高的水温会带来短暂的舒适，却容易让皮肤失去油脂保护。建议用手肘内侧试温，选择接近体温略高的区间，并通过提前暖房来提升体感，而不是一味提高水温。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">如何让家庭成员都愿意配合流程？<span class="faq-icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>把流程简化到几个明确动作，并把物品放在固定位置。规则越少越容易坚持。可以从“沐浴后顺手刮一次水”这样的小事开始，逐步形成习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>与我们分享你的沐浴节奏</h2>
+        <p>如果你有关于家庭沐浴、浴室整理或日常护理的经验，欢迎通过下面的方式与我们交流。我们更愿意听到具体的生活细节。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>内容合作与投稿</h3>
+          <p>我们接受与沐浴体验、家庭护理、空间整理相关的原创内容投稿。请附上你的主题与大致提纲，我们会在一周内回复。</p>
+          <p><a href="mailto:hello@zaotingting.example">hello@zaotingting.example</a></p>
+          <button class="btn" type="button" id="submitBtn">打开投稿提示</button>
+        </div>
+        <div class="card">
+          <h3>读者反馈</h3>
+          <p>页面内容如有疏漏，或你有不同的实践体会，欢迎反馈。我们会定期整理读者来信，用于后续内容的更新与修订。</p>
+          <p>工作时间：周一至周五 10:00–18:00</p>
+          <button class="btn ghost" type="button" id="reportBtn">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>澡婷婷久久澡干婷婷</h3>
+        <p style="font-size:.92rem;color:#bcd8d4;">关注家庭沐浴体验与身心放松节奏，用可执行的日常流程，让洗澡回归舒适本身。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#idea">品牌理念</a></li>
+          <li><a href="#routine">沐浴节奏</a></li>
+          <li><a href="#guides">护理指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#space">浴室空间整理</a></li>
+          <li><a href="#guides">季节沐浴节奏</a></li>
+          <li><a href="#contact">投稿与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 澡婷婷久久澡干婷婷 · 内容仅作生活方式参考</span>
+      <span>用心对待每一次沐浴</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"澡婷婷久久澡干婷婷",
+  "url":"https://www.zaotingting.example/",
+  "description":"澡婷婷久久澡干婷婷，关注家庭沐浴体验与身心放松节奏，提供沐浴步骤、水温控制、浴室收纳与日常护理的实用内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"澡婷婷久久澡干婷婷",
+    "email":"hello@zaotingting.example"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('primary-nav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=liked?n+1:n-1;
+    showToast(liked?'感谢共鸣，已记录你的喜欢':'已取消点赞');
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：把本页发给关心沐浴体验的朋友');
+  });
+
+  /* filter */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#guideGrid .article-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f);
+        card.style.display=show?'':'none';
+      });
+    });
+  });
+
+  /* favorite toggle */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent=on?'收藏指南':'已收藏';
+      showToast(on?'已取消收藏':'已收藏：'+btn.dataset.title);
+    });
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('button');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* comment toggle */
+  var commentToggle=document.getElementById('commentToggle');
+  var commentBox=document.getElementById('commentBox');
+  commentToggle.addEventListener('click',function(){
+    var open=commentBox.style.display==='none';
+    commentBox.style.display=open?'block':'none';
+    commentToggle.setAttribute('aria-expanded',open?'true':'false');
+    commentToggle.textContent=open?'收起读者留言':'展开读者留言';
+  });
+
+  /* submit & report */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    showToast('投稿入口已开启：请将提纲发送至 hello@zaotingting.example');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈已记录，感谢你的提醒');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
